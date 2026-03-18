@@ -43,8 +43,7 @@ At this point:
 
 Only after this setup run the probing macro.
 
-<img width="1444" height="799" alt="image" src="https://github.com/user-attachments/assets/8f612b49-46bf-4c19-90dd-47ce110d9118" />
-
+<img width="1135" height="720" alt="image" src="https://github.com/user-attachments/assets/5c577bb7-e8e6-45c1-8d95-faebf0505c2d" />
 
 ---
 
@@ -80,8 +79,7 @@ Requirements:
 
 This CSV represents the measured surface of your PCB.
 
-<img width="189" height="869" alt="image" src="https://github.com/user-attachments/assets/9b746764-da44-4578-8a78-63be907b367e" />
-
+<img width="199" height="496" alt="image" src="https://github.com/user-attachments/assets/6816692a-e121-41a1-9ee0-c20b3aa24c76" />
 
 ---
 
